@@ -2,8 +2,7 @@ const body = document.body;
 const header = document.querySelector('[data-header]');
 const menuButton = document.querySelector('.menu-toggle');
 const nav = document.querySelector('.site-nav');
-const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches
-  || new URLSearchParams(window.location.search).has('static');
+const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 const setHeader = () => header.classList.toggle('scrolled', window.scrollY > 40);
 setHeader();
